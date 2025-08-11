@@ -1,0 +1,14 @@
+{
+  "files": [],
+  "references": [
+    { "path": "./tsconfig.app.json" },
+    { "path": "./tsconfig.node.json" }
+  ],
+  "compilerOptions": {
+    "types": ["vitest/globals", "@vue/test-utils"]
+  },
+  "vueCompilerOptions": {
+    "globalTypesPath": "./.volar/global.d.ts"
+  },
+  "exclude": ["node_modules"]
+}
